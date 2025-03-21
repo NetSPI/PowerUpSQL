@@ -15411,7 +15411,7 @@ Function  Get-SQLServerLoginDefaultPw
        
         # Check if instance is in list
         $TblResultsTemp = ""
-        $TblResultsTemp = $DefaultPasswords | Where-Object { $_.instance -eq "$TargetInstance"}        
+        $TblResultsTemp = @($DefaultPasswords | Where-Object { $_.instance -eq "$TargetInstance"})        
 
         if($TblResultsTemp){    
             Write-Verbose "$Instance : Confirmed instance match." 
@@ -15428,8 +15428,8 @@ Function  Get-SQLServerLoginDefaultPw
 		# Grab and iterate username and password
 		for($i=0; $i -lt $TblResultsTemp.count; $i++){
 			#Write-Verbose $TblResultsTemp
-			$CurrentUsername = $TblResultsTemp.username[$i]
-			$CurrentPassword = $TblResultsTemp.password[$i]
+			$CurrentUsername = $TblResultsTemp[$i].username
+			$CurrentPassword = $TblResultsTemp[$i].password
 			$LoginTest = Get-SQLServerInfo -Instance $instance -Username $CurrentUsername -Password $CurrentPassword -SuppressVerbose
 			if($LoginTest){
 

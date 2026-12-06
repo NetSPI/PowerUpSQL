@@ -48,10 +48,10 @@ Function Get-SQLConnectionObject
             PS C:\> Get-SQLConnectionObject -Username myuser -Password mypass -Instance server1 -Encrypt Yes -TrustServerCert Yes -AppName "myapp"
             StatisticsEnabled                : False
             AccessToken                      : 
-            ConnectionString                 : Server=server1;Database=Master;User ID=myuser;Password=mypass;Connection Timeout=1 ;Application 
+            ConnectionString                 : Server=server1;Database=master;User ID=myuser;Password=mypass;Connection Timeout=1 ;Application 
                                                Name="myapp";Encrypt=Yes;TrustServerCertificate=Yes
             ConnectionTimeout                : 1
-            Database                         : Master
+            Database                         : master
             DataSource                       : server1
             PacketSize                       : 8000
             ClientConnectionId               : 00000000-0000-0000-0000-000000000000
@@ -129,7 +129,7 @@ Function Get-SQLConnectionObject
         # Set database filter
         if(-not $Database)
         {
-            $Database = 'Master'
+            $Database = 'master'
         }
 
         # Check if appname was provided
@@ -6231,10 +6231,10 @@ Function  Get-SQLServerLink
             a.is_rpc_out_enabled,
             a.is_data_access_enabled,
             a.modify_date
-            FROM [Master].[sys].[Servers] a
-            LEFT JOIN [Master].[sys].[linked_logins] b
+            FROM [master].[sys].[Servers] a
+            LEFT JOIN [master].[sys].[linked_logins] b
             ON a.server_id = b.server_id
-            LEFT JOIN [Master].[sys].[server_principals] c
+            LEFT JOIN [master].[sys].[server_principals] c
             ON c.principal_id = b.local_principal_id
         $DatabaseLinkNameFilter"
 

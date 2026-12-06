@@ -7,7 +7,7 @@
 		that can be run through msbuild to avoid EDR/White listing/Etc.
 
 		TODO:
-		1. Fix bug so you can set connString = @"Server=server\instance;Database=Master;Integrated Security=SSPI;";
+		1. Fix bug so you can set connString = @"Server=server\instance;Database=master;Integrated Security=SSPI;";
 		2. enable option feature without hardcoding
 		3. fix status command
 		4. fix http exil
@@ -468,9 +468,9 @@
 						Console.WriteLine("\n");
 						Console.WriteLine(" COMMAND: setconn"); 
 						Console.WriteLine("  DESCRIPTION	By default the connection string is harded coded.  Use this command to change it on the fly.");
-						Console.WriteLine("   EXAMPLE 1  	setconn Server=SERVER\\Instance;Database=Master;User ID=Username;Password=Pass123!;"); 
-						Console.WriteLine("   EXAMPLE 2  	setconn Server=SERVER\\Instance;Database=Master;Integrated Security=SSPI;"); 
-						Console.WriteLine("   EXAMPLE 3  	setconn Server=SERVER\\Instance;Database=Master;Integrated Security=SSPI;uid=domain\\user;pwd=Pass123!"); 
+						Console.WriteLine("   EXAMPLE 1  	setconn Server=SERVER\\Instance;Database=master;User ID=Username;Password=Pass123!;"); 
+						Console.WriteLine("   EXAMPLE 2  	setconn Server=SERVER\\Instance;Database=master;Integrated Security=SSPI;"); 
+						Console.WriteLine("   EXAMPLE 3  	setconn Server=SERVER\\Instance;Database=master;Integrated Security=SSPI;uid=domain\\user;pwd=Pass123!"); 
 						Console.WriteLine("\n");	
 						Console.WriteLine(" COMMAND: listsqlspn"); 
 						Console.WriteLine("  DESCRIPTION	Query the default logon server (domain controller) for SQL Servers SPNs as the current domain user.");
@@ -549,7 +549,7 @@
 					// Set connection string						
 					if(connString.Equals(""))
 					{
-						connString = @"Server=server\instance;Database=Master;Integrated Security=SSPI;";						
+						connString = @"Server=server\instance;Database=master;Integrated Security=SSPI;";						
 					}
 
 					// Create new connection

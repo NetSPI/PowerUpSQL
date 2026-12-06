@@ -108917,7 +108917,7 @@ Function Get-SQLConnectionObject
             PS C:\> Get-SQLConnectionObject -Username myuser -Password mypass -Instance server1 -Encrypt Yes -TrustServerCert Yes -AppName "myapp"
             StatisticsEnabled                : False
             AccessToken                      : 
-            ConnectionString                 : Server=server1;Database=Master;User ID=myuser;Password=mypass;Connection Timeout=1 ;Application 
+            ConnectionString                 : Server=server1;Database=master;User ID=myuser;Password=mypass;Connection Timeout=1 ;Application 
                                                Name="myapp";Encrypt=Yes;TrustServerCertificate=Yes
             ConnectionTimeout                : 1
             Database                         : Master
@@ -108998,7 +108998,7 @@ Function Get-SQLConnectionObject
         # Set database filter
         if(-not $Database)
         {
-            $Database = 'Master'
+            $Database = 'master'
         }
 
         # Check if appname was provided

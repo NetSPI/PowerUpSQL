@@ -114,10 +114,10 @@ Function Get-SQLC2ConnectionObject
             PS C:\> Get-SQLC2ConnectionObject -Username myuser -Password mypass -Instance server1 -Encrypt Yes -TrustServerCert Yes -AppName "myapp"
             StatisticsEnabled                : False
             AccessToken                      : 
-            ConnectionString                 : Server=server1;Database=Master;User ID=myuser;Password=mypass;Connection Timeout=1 ;Application 
+            ConnectionString                 : Server=server1;Database=master;User ID=myuser;Password=mypass;Connection Timeout=1 ;Application 
                                                Name="myapp";Encrypt=Yes;TrustServerCertificate=Yes
             ConnectionTimeout                : 1
-            Database                         : Master
+            Database                         : master
             DataSource                       : server1
             PacketSize                       : 8000
             ClientConnectionId               : 00000000-0000-0000-0000-000000000000
@@ -191,7 +191,7 @@ Function Get-SQLC2ConnectionObject
         # Set database filter
         if(-not $Database)
         {
-            $Database = 'Master'
+            $Database = 'master'
         }
 
         # Check if appname was provided

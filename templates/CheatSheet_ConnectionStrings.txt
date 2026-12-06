@@ -9,13 +9,13 @@ Authentication Options
 ----------------------
 
 Current Windows Account
-Server=Server\Instance;Database=Master;Integrated Security=SSPI;Connection Timeout=1"
+Server=Server\Instance;Database=master;Integrated Security=SSPI;Connection Timeout=1"
  
 Provided Windows Account
-Server=Server\Instance;Database=Master;Integrated Security=SSPI;Connection Timeout=1;uid=Domain\Account;pwd=Password;"
+Server=Server\Instance;Database=master;Integrated Security=SSPI;Connection Timeout=1;uid=Domain\Account;pwd=Password;"
 
 Provided SQL Login
-Server=Server\Instance;Database=Master;Connection Timeout=1;User ID=Username;Password=Password;"
+Server=Server\Instance;Database=master;Connection Timeout=1;User ID=Username;Password=Password;"
 
 
 -----------------------
@@ -23,25 +23,25 @@ Connection Type Options
 -----------------------
 
 TCP/IP
-Server=TCP:Server\Instance;Database=Master;Integrated Security=SSPI;Connection Timeout=1"
+Server=TCP:Server\Instance;Database=master;Integrated Security=SSPI;Connection Timeout=1"
 
 Named Pipes
 Connecting to instances by name, forcing a named pipes connection.
-Server=np:Server;Database=Master;Integrated Security=SSPI;Connection Timeout=1"
-Server=np:Server\Instance;Database=Master;Integrated Security=SSPI;Connection Timeout=1"
-Default instance: Server=\\APPHOST\pipe\unit\app;Database=Master;Integrated Security=SSPI;Connection Timeout=1"
-Named instance: Server=\\APPHOST\pipe\MSSQL$SQLEXPRESS\SQL\query;Database=Master;Integrated Security=SSPI;Connection Timeout=1"
+Server=np:Server;Database=master;Integrated Security=SSPI;Connection Timeout=1"
+Server=np:Server\Instance;Database=master;Integrated Security=SSPI;Connection Timeout=1"
+Default instance: Server=\\APPHOST\pipe\unit\app;Database=master;Integrated Security=SSPI;Connection Timeout=1"
+Named instance: Server=\\APPHOST\pipe\MSSQL$SQLEXPRESS\SQL\query;Database=master;Integrated Security=SSPI;Connection Timeout=1"
 
 VIA
-Server=via:Server\Instance;Database=Master;Integrated Security=SSPI;Connection Timeout=1"
+Server=via:Server\Instance;Database=master;Integrated Security=SSPI;Connection Timeout=1"
 
 Shared Memory
-Server=lpc:Servername\Instance;Database=Master;Integrated Security=SSPI;Connection Timeout=1"
-Server=(local);Database=Master;Integrated Security=SSPI;Connection Timeout=1"
-Server=(.);Database=Master;Integrated Security=SSPI;Connection Timeout=1"
+Server=lpc:Servername\Instance;Database=master;Integrated Security=SSPI;Connection Timeout=1"
+Server=(local);Database=master;Integrated Security=SSPI;Connection Timeout=1"
+Server=(.);Database=master;Integrated Security=SSPI;Connection Timeout=1"
 
 Dedicated Admin Connection
-Server=DAC:Server\Instance;Database=Master;Integrated Security=SSPI;Connection Timeout=1"
+Server=DAC:Server\Instance;Database=master;Integrated Security=SSPI;Connection Timeout=1"
 
 
 -----------------------
